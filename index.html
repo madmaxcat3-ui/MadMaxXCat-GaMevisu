@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>MadMaxCat — Visual Edition</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header><h1>MadMaxCat — Visual Edition (Top-down with smooth sprites)</h1></header>
+<main>
+  <section id="game-area">
+    <canvas id="game" width="1024" height="640"></canvas>
+    <div id="hud">
+      <div id="hp">❤ 100</div>
+      <div id="xp">★ Lv 1 (0/100)</div>
+      <div id="coins"><img src="assets/ui_coin.png"/> 0</div>
+    </div>
+  </section>
+  <aside id="menus">
+    <div class="panel" id="inventory"><h2>Inventario</h2><div id="invList"></div></div>
+    <div class="panel" id="shop"><h2>Tienda</h2><div id="shopList"></div></div>
+    <div class="panel" id="skins"><h2>Skins</h2><div id="skinsList"></div></div>
+  </aside>
+</main>
+<footer>MadMaxCat Visual — More graphical. For true 3D (Minecraft-like) we recommend Unity/Three.js build.</footer>
+<script src="game_visual.js"></script>
+</body>
+</html>
